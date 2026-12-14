@@ -7,16 +7,14 @@ category: Sustainability
 ---
 
 ### Project Overview
-In an ongoing collaboration with **DTU Food (National Food Institute of Denmark)**, my research focuses on **Project MOOMEAL**, an advanced data-driven framework for optimizing sustainable diets. 
+With colleagues at **DTU Food (National Food Institute of Denmark)**, I work on **MOOMEAL** (Multi-Objective Diet Optimization at Meal level). MOOMEAL suggests changes to individual meals that make them healthier and lower their greenhouse-gas emissions at the same time.
 
-This project leverages large-scale national dietary data to generate personalized meal optimization strategies that simultaneously maximize human health and minimize environmental impact. 
+It uses Danish national dietary survey data and starts from the meals people actually eat, not from average diets.
 
-### Core Approach
-To ensure our dietary recommendations are both sustainable and culturally plausible for the general population, we bridge advanced machine learning with nutritional epidemiology:
-* **Dietary Pattern Mapping:** We apply natural language processing (NLP) techniques to massive datasets of meal sequences, allowing us to map and cluster complex food co-occurrence patterns in real-world diets.
-* **Algorithmic Optimization:** We developed a mathematical optimization framework to recommend targeted food substitutions. The model carefully balances health indices and climate boundaries (such as Greenhouse Gas Emissions) while strictly respecting the user's original macronutrient intake and personal preferences.
+### Approach
+To keep the suggestions sustainable and culturally plausible, we combine machine learning with nutritional epidemiology. First, we apply natural language processing to recorded meal sequences to find and cluster foods that people tend to eat together. Then, a mathematical optimization model recommends targeted food substitutions. It balances a health index against greenhouse-gas emissions while staying close to each person's original macronutrient intake and preferences.
 
-### Current Status & Impact
-By anchoring our algorithms to real, observed dietary behaviors rather than theoretical averages, the framework successfully produces personalized, nutritionally and environmentally improved meal recommendations for the Danish adult population. 
+### Current Status
+The framework produces personalized meal recommendations for Danish adults that are better for both health and the environment.
 
-*(Manuscripts detailing the full methodology and population-level results are currently in preparation).*
+*(Manuscripts describing the method and the population-level results are in preparation.)*
