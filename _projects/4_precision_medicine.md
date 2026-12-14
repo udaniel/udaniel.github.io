@@ -8,7 +8,7 @@ category: Clinical AI
 ---
 
 ### Project Overview
-During my PhD and early postdoctoral work at Université Paris Cité and Stanford University, I led the development of virtual biopsy systems and automated histological classification models for kidney and heart transplant recipients. 
+During my PhD and postdoctoral work at Université Paris Cité, I led the development of a virtual biopsy system and an automated histological classification system for kidney transplant recipients. 
 
 This work successfully translated complex biostatistics into clinical tools that minimize invasive procedures, improve diagnostic precision, and assess macro-level healthcare system shocks (such as pandemics) on global transplant networks.
 

@@ -15,6 +15,7 @@ description: A summary of my teaching, supervision, and mentoring activities.
 
 ## Special Educational Support (SPS), Technical University of Denmark
 
+- 3 students with special needs – Autumn 2026  
 - 5 students with special needs – Spring 2026  
 - 3 students with special needs – Autumn 2025  
 - 1 student with special needs – Spring 2025  
@@ -23,8 +24,12 @@ description: A summary of my teaching, supervision, and mentoring activities.
 
 ## PhD Co‑supervision
 
-- **Teresa Rebelo** (DTU) – *Machine Learning Assessment of Healthy Lifestyles*  
+- **Teresa Rebelo** (DTU), 02/2025 – 09/2026 – *Machine Learning Assessment of Healthy Lifestyles*  
   Co‑supervised with Assistant Prof. Daniel Fozer and Prof. Olivier Jolliet.
+
+## Master's Co‑supervision
+
+- **Sofie Karoline Traun** (DTU) – since 09/2026
 
 ## Mentoring
 
@@ -45,4 +50,4 @@ description: A summary of my teaching, supervision, and mentoring activities.
 
 ---
 
-*Last updated: June 2026*
+*Last updated: December 2026*
