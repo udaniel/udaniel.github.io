@@ -90,37 +90,41 @@ description: >
    *medRxiv*, 2026 (preprint; under review at *Nature Climate Change*).  
    DOI: [10.64898/2026.06.10.26355381](https://doi.org/10.64898/2026.06.10.26355381)
 
-2. **Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models**  
+2. **Measurement error in self-measured inputs of a machine learning screening tool for prediabetes and diabetes: a simulation study with a simpler comparator model**  
+   Yoo D., Maggiore U., Jolliet O.  
+   *Journal of Clinical Epidemiology* (under review).
+
+3. **Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models**  
    Yoo D., Nguyen V., Zimmerman S., Jolliet O., Nordman M.  
    *npj Digital Public Health*, 2026; 1(1): 51.  
    DOI: [10.1038/s44482-026-00061-3](https://doi.org/10.1038/s44482-026-00061-3)
 
-3. **MERWACS: Development and External Validation of a Non‑Invasive Machine Learning Tool for Identifying Subjects to be Screened for CKD**  
+4. **MERWACS: Development and External Validation of a Non‑Invasive Machine Learning Tool for Identifying Subjects to be Screened for CKD**  
    Yoo D., Nguyen V., Maggiore U., Jolliet O.  
    *PLOS Digital Health*, 2026; 5(7): e0001486.  
    DOI: [10.1371/journal.pdig.0001486](https://doi.org/10.1371/journal.pdig.0001486)
 
-4. **Enhancing Prediabetes and Diabetes Detection Through a Machine Learning‑Enabled Self‑Assessment Approach**  
+5. **Enhancing Prediabetes and Diabetes Detection Through a Machine Learning‑Enabled Self‑Assessment Approach**  
    Yoo D., Maggiore U., Jolliet O.  
    *Journal of Clinical Epidemiology*, 2026; 195: 112266.  
    DOI: [10.1016/j.jclinepi.2026.112266](https://doi.org/10.1016/j.jclinepi.2026.112266)
 
-5. **Artificial intelligence for forecasting live donor kidney function** [Editorial]  
+6. **Artificial intelligence for forecasting live donor kidney function** [Editorial]  
    Yoo D., Maggiore U.  
    *Journal of Nephrology*, 2024; 37(6): 1429‑1431.  
    DOI: [10.1007/s40620-024-02040-4](https://doi.org/10.1007/s40620-024-02040-4)
 
-6. **A machine learning‑driven virtual biopsy system for kidney transplant patients**  
+7. **A machine learning‑driven virtual biopsy system for kidney transplant patients**  
    Yoo D.\*, Divard G.\*, Raynaud M., et al.  
    *Nature Communications*, 2024; 15: 554.  
    DOI: [10.1038/s41467-023-44595-z](https://doi.org/10.1038/s41467-023-44595-z)
 
-7. **An automated histological classification system for precision diagnostics of kidney allografts**  
+8. **An automated histological classification system for precision diagnostics of kidney allografts**  
    Yoo D.\*, Goutaudier V.\*, Divard G., et al.  
    *Nature Medicine*, 2023; 29: 1211‑1220.  
    DOI: [10.1038/s41591-023-02323-6](https://doi.org/10.1038/s41591-023-02323-6)
 
-8. **COVID‑19 Pandemic Consequences On Worldwide Organ Transplantation: a population‑based study**  
+9. **COVID‑19 Pandemic Consequences On Worldwide Organ Transplantation: a population‑based study**  
    Aubert O.\*, Yoo D.\*, Zielinski D.\*, Cozzi E.\*, et al.  
    *The Lancet Public Health*, 2021; 6(10): e709‑e719.  
    DOI: [10.1016/S2468-2667(21)00200-0](https://doi.org/10.1016/S2468-2667(21)00200-0)
